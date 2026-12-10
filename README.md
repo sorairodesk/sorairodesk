@@ -4,7 +4,7 @@
 
 ## リポジトリ
 
-- [office-automation-tools](https://github.com/sorairodesk/office-automation-tools) — 転記・Excel 差分チェックなど、事務作業の自動化ツール
+- [office-automation-tools](https://github.com/sorairodesk/office-automation-tools) — Excel 差分チェックなど、事務作業の自動化ツール
 - [kintone-tools](https://github.com/sorairodesk/kintone-tools) — kintone 連携のサンプル
 - [gas-templates](https://github.com/sorairodesk/gas-templates) — Google Apps Script のテンプレート
 - [ai-agent-works](https://github.com/sorairodesk/ai-agent-works) — AI エージェントのハーネス、MCP サーバー、PR レビューなどの実装サンプル
