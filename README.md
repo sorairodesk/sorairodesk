@@ -2,13 +2,21 @@
 
 データ処理の代行と、業務自動化ツールの開発をしています。
 
-## リポジトリ
+## 公開リポジトリ
 
-- [office-automation-tools](https://github.com/sorairodesk/office-automation-tools) — Excel 差分チェックなど、事務作業の自動化ツール
-- [kintone-tools](https://github.com/sorairodesk/kintone-tools) — kintone 連携のサンプル
-- [gas-templates](https://github.com/sorairodesk/gas-templates) — Google Apps Script のテンプレート
-- [ai-agent-works](https://github.com/sorairodesk/ai-agent-works) — AI エージェントのハーネス、MCP サーバー、PR レビューなどの実装サンプル
-- [invoice-ocr-sample](https://github.com/sorairodesk/invoice-ocr-sample) — 外貨インボイス（PDF）の抽出と発注データ照合のデモ
-- [discord-panel-bot](https://github.com/sorairodesk/discord-panel-bot) — Discord の固定パネル（ボタンでロールの付け外し）Bot テンプレート
+- [projectdeck](https://github.com/sorairodesk/projectdeck) — AIエージェントのオーケストレーション基盤。MCPサーバー、承認フロー、権限設計、複数エージェントの役割分担と検証ループを備え、日常運用しています
+- [nas-os](https://github.com/sorairodesk/nas-os) — x86_64向けに自作しているOS。ブートローダからカーネルまで自作し、NAS用OSを目指しています
+
+## 実装経験
+
+以下のような構成のものを実装してきました。コード自体は非公開ですが、必要であればサンプルや画面をお見せできます。
+
+- AIエージェント基盤（ツール設計、権限の切り分け、承認フロー、検証ループ）と、単発の指示文をエージェント向けプロンプトに作り変える設計。AWS Quick上での動作確認も行っています
+- MCPサーバーの実装（stdio JSON-RPC）
+- PDF・帳票の抽出とExcel転記、発注データとの照合
+- kintone連携（空き確認の候補算出、レコードの読み書き）
+- Google Apps ScriptによるGmail添付ファイルのスプレッドシート転記
+- Excel／CSVの差分チェック
+- Discord Bot（固定パネルからのロール付け外し）
 
 お仕事のご相談は、ココナラ・クラウドワークス・ランサーズの各サービス経由でお願いします。
